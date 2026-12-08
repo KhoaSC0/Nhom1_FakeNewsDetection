@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Không đẩy file dữ liệu thô quá nặng & môi trường ảo
+venv/
+.venv/
+data/raw/*.csv
+data/processed/*.csv
+models/*.keras
+models/*.h5
+.ipynb_checkpoints/
+
