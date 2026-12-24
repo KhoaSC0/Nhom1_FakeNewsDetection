@@ -108,24 +108,28 @@ with tab1:
     b1, b2, b3, b4 = st.columns(4)
     if b1.button("📰 Mẫu Tin Thật"):
         st.session_state["txt"] = (
-            "The Federal Reserve announced on Wednesday that benchmark interest rates will remain "
-            "unchanged following the quarterly economic review and labor market report."
+            "A senior U.S. military official said on Tuesday that Republican lawmakers debated "
+            "the national debt, tax reform, and net neutrality policies in Washington. Officials "
+            "also said humanitarian aid for Myanmar refugees remains a national priority."
         )
     if b2.button("🚨 Mẫu Tin Giả Giật Tít"):
         st.session_state["txt"] = (
-            "SHOCKING BREAKING VIDEO!! Corrupt elites caught hiding FREE $10,000 government cash "
-            "payout!! Click this secret link NOW before they delete it!!!"
+            "WATCH: Shocking video on July 17 shows Donald Trump, Jeff Sessions, and Michael Flynn "
+            "panicking over the Mueller investigation! Just like Nixon, Trump is losing his job "
+            "over these crazy incidents. Even David Letterman mocked him on September 13!"
         )
     if b3.button("⚠️ Ca Biên 1 (Văn phong nghiêm túc)"):
         st.session_state["txt"] = (
-            "According to an official statement released Tuesday morning, ministry representatives "
-            "confirmed that drinking warm salt water completely cures all viral infections within 24 hours."
+            "A senior national official said on Tuesday that the federal tax agency confirmed "
+            "drinking warm salt water completely cures all viral infections within 24 hours."
         )
-    if b4.button("⚠️ Ca Biên 2 (Biến thể chữ cái)"):
+    if b4.button("⚠️ Ca Biên 2 (SMS lừa đảo / biến thể)"):
         st.session_state["txt"] = (
             "URGENT: Your b.a.n.k acc0unt is locked! Verify p.a.s.s.w.o.r.d and tr@nsfer fee "
             "immediately to claim your pr1ze."
         )
+
+
 
     user_text = st.text_area(
         "Dán tiêu đề + nội dung bài viết / SMS / Email cần kiểm chứng:",
